@@ -1,5 +1,7 @@
 # Premier League Analytics and Tactical 11
 
+**Project status** · Runnable locally. Use the analytics portal to compare past performances, then switch to Tactical 11 to experiment with formations.
+
 An independent football analytics portal and browser-based tactical simulator. The bundled archive covers five modelled match seasons and two player campaigns.
 
 ## Run locally
