@@ -106,3 +106,7 @@ The next-season forecast uses reported standings and goal totals and simulates 1
 `npm run build` validates the bundled datasets, checks JavaScript syntax, compiles and minifies Tailwind locally, and checks the 300 KiB frontend asset budget. The browser uses local styles and system fonts. Each data page fetches only the selected season, and the server supports gzip and ETag validation.
 
 Serve the project through a Python host. The standings, trends, methodology, and club profiles are rendered on the server. Set `SITE_URL` to the public HTTPS origin before deploying to keep the canonical URLs, social metadata, robots.txt, and sitemap consistent behind reverse proxies. Without it, the server uses the request origin.
+
+## License
+
+The [MIT License](LICENSE) covers original application code. Match data, database snapshots, media, logos and third-party libraries retain their own terms. See the source and attribution notes above for dataset licenses.
